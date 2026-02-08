@@ -1,0 +1,16 @@
+{
+  "extractedFields": {},
+  "missingFields": [
+    "policy_number",
+    "policyholder_name",
+    "date_of_loss",
+    "location_of_loss",
+    "description_of_accident",
+    "vehicle_year",
+    "vehicle_make",
+    "vehicle_model",
+    "vin"
+  ],
+  "recommendedRoute": "manual_review",
+  "reasoning": "Missing fields: policy_number, policyholder_name, date_of_loss, location_of_loss, description_of_accident, vehicle_year, vehicle_make, vehicle_model, vin"
+}

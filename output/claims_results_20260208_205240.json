@@ -1,0 +1,31 @@
+{
+  "extractedFields": {},
+  "missingFields": [
+    "policy_number",
+    "policyholder_name",
+    "date_of_loss",
+    "location_of_loss",
+    "description",
+    "vehicle_year",
+    "vehicle_make",
+    "vehicle_model",
+    "vin"
+  ],
+  "dataIssues": [],
+  "claimType": "collision",
+  "hasAttachments": false,
+  "recommendedRoute": "manual_review",
+  "reasoning": "Missing 9 required field(s)",
+  "flags": [
+    "incomplete_data"
+  ],
+  "priority": "normal",
+  "estimatedProcessingTime": "5-7 days",
+  "metadata": {
+    "file": "ACORD-Automobile-Loss-Notice-12.05.16.pdf",
+    "fileSize": "139.7 KB",
+    "processingTimestamp": "2026-02-08T20:52:40.910590",
+    "extractionTime": "N/A",
+    "agentVersion": "1.0.0"
+  }
+}
